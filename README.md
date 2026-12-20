@@ -19,5 +19,11 @@ for the information to be added to the webpage. The code was performed with thro
 generating the checksum would be caught, thus preventing future code from crashing the service. It's important to code
 with strict guidelines to prevent a compounding of errors that could lead to down time for a website or application.
   Improving the application involved a few steps, starting with running a dependency check tool. In this case, it was 
-  the OWASP Maven plugin running in Eclipse to compile a list of the security flaws across all of the applications packages.
-  This tool lets us see what pieces of the project needed to be updated or modified to prevent vulnerabilities in the code. 
+the OWASP Maven plugin running in Eclipse to compile a list of the security flaws across all of the applications packages.
+This tool lets us see what pieces of the project needed to be updated or modified to prevent vulnerabilities in the code. 
+I would say the biggest take away from this project was the ability to run static testing and getting familiar with 
+assessing the risks of packages used in an application. False positives do exist, so identifying the things that are
+within acceptable bounds is very important from a time saving perspective.  A team can't be expected to fix every single
+flaw with library code, but if you are being exposed by a very specific vector, you can pin point the problem areas.
+
+  
